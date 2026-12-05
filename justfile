@@ -7,13 +7,13 @@ clean:
 
 config:
     mkdir -p {{build_dir}}
-    make O={{build_dir}} ARCH=arm CROSS_COMPILE={{cross_compile}} mx6ull_alientek_emmc_decfconfig
+    make O={{build_dir}} ARCH=arm CROSS_COMPILE={{cross_compile}} mx6ull_alientek_emmc_defconfig
 
 menuconfig:
     make O={{build_dir}} ARCH=arm CROSS_COMPILE={{cross_compile}} menuconfig
 
 build:
-    make O={{build_dir}} ARCH=arm CROSS_COMPILE={{cross_compile}} -j{{num_cpus()}}
+    bear -- make O={{build_dir}} ARCH=arm CROSS_COMPILE={{cross_compile}} -j{{num_cpus()}}
 
 rebuild: clean config build
 
