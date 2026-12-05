@@ -260,10 +260,10 @@ static int setup_lcd(void)
 	imx_iomux_v3_setup_multiple_pads(lcd_pads, ARRAY_SIZE(lcd_pads));
 
 	/* Reset the LCD */
-	gpio_request(IMX_GPIO_NR(5, 9), "lcd reset");
-	gpio_direction_output(IMX_GPIO_NR(5, 9), 0);
-	udelay(500);
-	gpio_direction_output(IMX_GPIO_NR(5, 9), 1);
+	// gpio_request(IMX_GPIO_NR(5, 9), "lcd reset");
+	// gpio_direction_output(IMX_GPIO_NR(5, 9), 0);
+	// udelay(500);
+	// gpio_direction_output(IMX_GPIO_NR(5, 9), 1);
 
 	/* Set Brightness to high */
 	gpio_request(IMX_GPIO_NR(1, 8), "backlight");

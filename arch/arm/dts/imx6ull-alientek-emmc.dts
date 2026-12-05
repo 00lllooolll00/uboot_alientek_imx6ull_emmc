@@ -95,6 +95,22 @@
 
 	pinctrl_enet2_reset: enet2resetgrp {
 		fsl,pins = < MX6UL_PAD_SNVS_TAMPER8__GPIO5_IO08 0x10b0 >;
-	};
-		
+	};		
+};
+
+// 适配正点原子 4.3 寸(800x480) LCD屏幕
+&timing0 {
+    clock-frequency = <31000000>;
+    hactive = <800>;
+    vactive = <480>;
+    hfront-porch = <40>;
+    hback-porch = <88>;
+    hsync-len = <48>;
+    vback-porch = <32>;
+    vfront-porch = <13>;
+    vsync-len = <3>;
+    hsync-active = <0>;
+    vsync-active = <0>;                                                                                                                                            
+    de-active = <1>;
+    pixelclk-active = <0>;
 };
