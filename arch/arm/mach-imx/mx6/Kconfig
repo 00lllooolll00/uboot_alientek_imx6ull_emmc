@@ -580,6 +580,18 @@ config TARGET_MX6ULL_14X14_EVK
 	select OF_SYSTEM_SETUP
 	imply CMD_DM
 
+config TARGET_MX6ULL_ALIENTEK_EMMC
+	bool "Support mx6ull_alientek_emmc"
+	depends on MX6ULL
+	select BOARD_LATE_INIT
+	select DM
+	select DM_THERMAL
+	select IOMUX_LPSR
+	select IMX_MODULE_FUSE
+	select OF_SYSTEM_SETUP
+	imply CMD_DM
+
+
 config TARGET_MX6ULZ_SMM_M2
 	bool "Support imx6ulz_smm_m2"
 	depends on MX6ULL
@@ -856,5 +868,6 @@ source "board/udoo/neo/Kconfig"
 source "board/wandboard/Kconfig"
 source "board/BuR/brppt2/Kconfig"
 source "board/out4/o4-imx6ull-nano/Kconfig"
+source "board/alientek/mx6ull_alientek_emmc/Kconfig"
 
 endif

@@ -1,0 +1,8 @@
+MX6ULLEVK BOARD
+M:	n1netynine99 <n1netynine99@qq.com>
+S:	Maintained
+F:	board/alientek/mx6ull_alientek_emmc
+F:	include/configs/mx6ull_alientek_emmc.h
+F:	configs/mx6ull_alientek_emmc_defconfig
+F:	configs/mx6ull_alientek_emmc_defconfig
+F:	configs/mx6ull_alientek_emmc_defconfig

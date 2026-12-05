@@ -1,0 +1,17 @@
+if TARGET_MX6ULL_ALIENTEK_EMMC
+
+config SYS_BOARD
+	default "mx6ull_alientek_emmc"
+
+config SYS_VENDOR
+	default "alientek"
+
+config SYS_CONFIG_NAME
+	default "mx6ull_alientek_emmc"
+
+config IMX_CONFIG
+	default "board/alientek/mx6ull_alientek_emmc/imximage.cfg"
+
+config TEXT_BASE
+	default 0x87800000
+endif
