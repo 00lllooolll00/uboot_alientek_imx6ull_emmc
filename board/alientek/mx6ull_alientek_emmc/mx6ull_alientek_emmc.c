@@ -235,7 +235,10 @@ static int setup_fec(void)
 
 int board_phy_config(struct phy_device *phydev)
 {
-	phy_write(phydev, MDIO_DEVAD_NONE, 0x1f, 0x8190);
+	// 公版 EVK 用的 Micrel KSZ8081 在 0x1f 寄存器里配置 50MHz 时钟
+	//  V2.4 底板的 SR8201F / RTL8201F 里，0x1f 是 Page Select（页选择）寄存器
+	// 往里写 0x8190 会直接把 PHY 切到不存在的寄存器页，导致后面 PHY 配置全部失灵
+	// phy_write(phydev, MDIO_DEVAD_NONE, 0x1f, 0x8190);
 
 	if (phydev->drv->config)
 		phydev->drv->config(phydev);
